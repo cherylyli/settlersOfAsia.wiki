@@ -33,4 +33,6 @@ For event xxx, there will be a Commands.xxx.
 
 Socket events and their corresponding data format are specified in **server/engine/document** folder.
 
+**To be consistent, if you add a new socket event, please add it and its data format to document folder**
+
 
