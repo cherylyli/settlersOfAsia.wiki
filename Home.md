@@ -15,7 +15,11 @@ For example, user want to build a settlement.
 
 In client side:
 ```javascript
-sock.emit('BUILD_SETTLEMENT', relevant_data)
+sock.emit('BUILD_SETTLEMENT', relevant_data);
+sock.on('BUILD_SETTLEMENT_SUCCESS', function(received_data){
+    // ... do some stuffs with data
+    // ... and some jquery to change UI
+});
 ```
 Here, 'BUILD_SETTLEMENT' is an socket.io event.
 
@@ -26,10 +30,11 @@ In **engine.js**, we do
 ```javascript
 got('BUILD_SETTLEMENT', function(relevant_data){
     Commands.buildSettlement(var1, var2...);
+    send('BUILD_SETTLEMENT_SUCCESS, some_data);
 }
 ```
 
-This listens for 'BUILD_SETTLEMENT' event. (``got`` is a helper function that wraps ``socket.on``, performs logging and optionally additional preprocessing)
+This listens for 'BUILD_SETTLEMENT' event, builds the settlement, and sends client back an acknowledgement (``got`` and send are wrappers around ``socket.on`` and ``socket.emit``, so we can perform logging and additional preprocessing)
 
 For event xxx, there will be a Commands.xxx. 
 
