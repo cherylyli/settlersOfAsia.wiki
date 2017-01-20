@@ -27,7 +27,7 @@ In **engine.js**, we do
         Commands.buildSettlement(var1, var2...);
     }
 
-This listens for 'BUILD_SETTLEMENT' event.
+This listens for 'BUILD_SETTLEMENT' event. (We actually use a customized helper function (got), which just wraps the socket.io)
 
 For event xxx, there will be a Commands.xxx. 
 
