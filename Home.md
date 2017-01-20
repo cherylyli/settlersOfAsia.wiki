@@ -21,7 +21,7 @@ sock.on('BUILD_SETTLEMENT_SUCCESS', function(received_data){
     // ... do some jquery to change UI
 });
 ```
-Here, 'BUILD_SETTLEMENT' is an socket.io event.
+Here, 'BUILD_SETTLEMENT' is an socket.io event. 
 
 In server side:
 
@@ -35,7 +35,7 @@ got('BUILD_SETTLEMENT', function(relevant_data){
 }
 ```
 
-This listens for 'BUILD_SETTLEMENT' event, builds the settlement, and sends client back an acknowledgement (``got`` and send are wrappers around ``socket.on`` and ``socket.emit``, so we can perform logging and additional preprocessing)
+This listens for 'BUILD_SETTLEMENT' event, builds the settlement, and sends client back an acknowledgement. ``got`` and ``send`` are wrappers around ``socket.on`` and ``socket.emit``, so we can perform logging and additional preprocessing.
 
 For event xxx, there will be a Commands.xxx. 
 
