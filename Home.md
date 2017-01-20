@@ -15,7 +15,7 @@ For example, user want to build a settlement.
 
 In client side:
 
-    socket.emit('BUILD_SETTLEMENT', relevant-data)
+    socket.emit('BUILD_SETTLEMENT', relevant_data)
 
 Here, 'BUILD_SETTLEMENT' is an socket.io event.
 
@@ -23,11 +23,11 @@ In server side:
 
 In **engine.js**, we do
 
-    socket.on('BUILD_SETTLEMENT',function(relevant-data){
+    got('BUILD_SETTLEMENT',function(relevant_data){
         Commands.buildSettlement(var1, var2...);
     }
 
-This listens for 'BUILD_SETTLEMENT' event. (We actually use a customized helper function (got), which just wraps the socket.io)
+This listens for 'BUILD_SETTLEMENT' event. (``got`` is a helper function that wraps ``socket.on``, performs logging and optionally additional preprocessing)
 
 For event xxx, there will be a Commands.xxx. 
 
