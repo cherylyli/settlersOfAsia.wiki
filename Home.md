@@ -18,7 +18,7 @@ In client side:
 sock.emit('BUILD_SETTLEMENT', relevant_data);
 sock.on('BUILD_SETTLEMENT_SUCCESS', function(received_data){
     // ... do some stuffs with data
-    // ... and some jquery to change UI
+    // ... do some jquery to change UI
 });
 ```
 Here, 'BUILD_SETTLEMENT' is an socket.io event.
@@ -30,7 +30,7 @@ In **engine.js**, we do
 ```javascript
 got('BUILD_SETTLEMENT', function(relevant_data){
     Commands.buildSettlement(var1, var2...);
-    send('BUILD_SETTLEMENT_SUCCESS, some_data);
+    send('BUILD_SETTLEMENT_SUCCESS, some_data');
 }
 ```
 
