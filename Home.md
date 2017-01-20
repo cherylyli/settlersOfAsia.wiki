@@ -15,7 +15,7 @@ For example, user want to build a settlement.
 
 In client side:
 ```javascript
-socket.emit('BUILD_SETTLEMENT', relevant_data)
+sock.emit('BUILD_SETTLEMENT', relevant_data)
 ```
 Here, 'BUILD_SETTLEMENT' is an socket.io event.
 
