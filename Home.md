@@ -30,6 +30,7 @@ In **engine.js**, we do
 ```javascript
 got('BUILD_SETTLEMENT', function(relevant_data){
     Commands.buildSettlement(var1, var2...);
+    // ...
     send('BUILD_SETTLEMENT_SUCCESS, some_data');
 }
 ```
