@@ -1,8 +1,8 @@
-#Client side
+# Client side
 + Client side stuff (lobby stuff, css, html etc) is in **Public** folder
 
 
-#Server side
+# Server side
 + **engine.js** runs the game for user.
 
 + Basically it listens for socket events clients send to server, and run the corresponding game Command.
@@ -10,7 +10,7 @@
 + All available game commands are specified in **Commands.js**, this is the interface for game logic.
 
 
-##Example
+## Example
 For example, user want to build a settlement.
 
 In client side:
