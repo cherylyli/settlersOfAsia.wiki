@@ -41,8 +41,8 @@ For event xxx, there will be a Commands.xxx.
 
 Socket events and their corresponding data format are specified in **server/engine/document** folder.
 
-**To be consistent:
+**To be consistent:**
 1. if you add a new socket event, please add it and its data format to document folder. 
-2. all events name are UPPERCASE linked with underscores.**
+2. all events name are UPPERCASE linked with underscores.
 
 
